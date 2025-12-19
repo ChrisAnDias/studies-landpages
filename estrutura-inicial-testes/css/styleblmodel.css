@@ -1,0 +1,35 @@
+/*css reset */
+* {
+    margin: 0;
+}
+
+.minhadiv {
+    width: 1000px;
+    height: 1000px;
+    background-color: red;
+    margin: 5px; /* Distancia o elemento em todas as direções em 10px */
+    padding: 50px;
+   
+   /*   
+    margin-top: 20px; - Distancia o elemento do topo apenas, em 10px 
+    margin-left: ;    - Distancia o elemento da esquerda apenas
+    margin-bottom: ;  - Distancia o elemento de baixo apenas
+    margin-right: ;   - Distancia o elemento da direita apenas
+
+    serve para o padding também
+    */
+    
+    margin: 10px 20px; /*primeir valor distancia cima e baixo, segundo esquerda e direita */
+
+    margin: 10xp 20xp 5xp 15px; /*ordem de distanciamento: cima - direita - baixo - esquerda */
+
+}
+
+.filhodiv {
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    margin: 10px;
+    border: 2px dashed white;
+    border-radius: 20px;
+}

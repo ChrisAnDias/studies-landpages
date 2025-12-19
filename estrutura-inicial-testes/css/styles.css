@@ -1,0 +1,89 @@
+/*Abaixo é possível ver linhas de códigos testanto elementos de estilização (css) para uma página web genérica chamada 'index'*/
+
+
+/*código reset (um tipo). Limpa de toda formatação, possibilitanto a formatação ao modo do programador */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+/*Define o comprimento da tela. Acima de 100 já é possível ver que um scroll irá surgir, permitindo a tela rolar para baixo e para o lado*/
+body {
+    height: 200vh;
+    width: 200vw;
+}
+
+/*Atribui à div, que se trata no caso de um texto, um tamanho de fonte de 20px*/
+div{
+    font-size: 20px;
+}
+
+/*Estiliza o texto(h1) contido na div. A medida en é em referÊncia à div e não ao html*/
+h1 {
+    font-size: 1en;
+    color: red;
+}
+
+/* o .pai é como se chama uma div por classe. No caso a classe possui o nome 'pai'.
+No caso da estilização abaixo é possível ver que se atribui uma largura e altuda à div, uma cor de backgroud para ser possível
+visualizarmos, e uma posição fixada. Mesma lógica segue para .filho */
+.pai {
+    width: 60%;
+    height: 100px;
+    background-color: red;
+    position: fixed;
+}
+
+.filho {
+    width: 50%;
+    height: 50px;
+    background-color: green;
+}
+
+.div2 {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: sticky;
+    top: 0px;
+}
+
+.div3 {
+    width: 50px;
+    height: 50px;
+    background-color: gray;
+    position: relative;
+    top: 100px;
+    transition: 2s;
+}
+
+/*Como a div3 possui um atributo 'transition', indicando que algo acontecerá quando o mouse passar por cima do elemento, a seção
+abaixo ':hover' irá configurar como será as novas características do novo elemento.*/
+.div3:hover {
+    width: 500px;
+    height: 500px;
+    background-color: red;
+    position: relative; 
+    top: 100px;
+}
+
+.absolute {
+    width: 80px;
+    height: 80px;
+    background-color: rgb(32, 54, 20);
+    position: absolute;
+    top: 200px;
+}
+
+.input {
+    border: 1px solid black;
+}
+
+.input:disabled {
+    border: 1px solid red;
+}
+
+.input2::before { 
+    content: 'blá blá blá';
+}
